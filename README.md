@@ -1,7 +1,10 @@
 <h1 align="center">Hi 👋, I'm Hulisani Ratshiedana</h1>
-<p >I love solving complex business problems leveraging data. My Github profile showcases various Python, PostgreSQL, Machine Learning, NLP, Computer vision projects that demonstrate my technical abilities and ability to apply data science concepts to real-world problems. From data gathering, cleaning and exploration, to building predictive models and creating data visualizations, I am dedicated to delivering high-quality solutions.</p>
+<p >I love solving complex business problems leveraging data. My Github profile showcases my Data Engineering skills. I'm a Backend Engineer with a strong foundation in Python and FastAPI. Experienced in building 
+high-efficiency backend systems, structured API routers, and comprehensive testing frameworks to ensure 
+data reliability. Passionate about transitioning this expertise into designing robust data pipelines, scalable 
+infrastructure, and automated ETL workflows </p>
 
-- 🔭 I’m currently working on Google Cloud Platform project which includes ETL, Power Bi Dashboard, Machine Learning concepts. **Hospital Healthcare Project**
+- 🔭 I’m currently working on Google Cloud Platform project. **Kruger National Park: End-to-End Pipeline on GCP**
 
 - 📫 How to reach me **rachyhuly17@gmail.com**
 
